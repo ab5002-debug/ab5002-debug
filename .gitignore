@@ -416,3 +416,8 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# profile cards
+node_modules/
+profile/data/
+profile/preview.html

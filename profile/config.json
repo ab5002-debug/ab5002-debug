@@ -1,0 +1,68 @@
+{
+  "username": "ab5002-debug",
+  "name": "ARDA",
+  "role": "Junior Software Developer",
+  "location": "Manisa, Turkey",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 110, "top": 70, "size": 250 },
+    "background": "dark",
+    "threshold": 7
+  },
+  "about": [
+    { "message": "Actively improving my English", "date": "today" },
+    { "message": "Shipped House Price Prediction with a stacking ensemble", "date": "Sep 19, 2026" },
+    { "message": "Learned SQL Server aggregates, GROUP BY and HAVING", "date": "Apr 29, 2026" },
+    { "message": "Practiced C# loops, arrays and logic challenges", "date": "Apr 25, 2026" },
+    { "message": "Shipped Employee Churn Prediction with 89.92% accuracy", "date": "Apr 23, 2026" }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "WinForms", "icon": "winforms" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "Visual Studio", "icon": "visualstudio" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Jupyter", "icon": "jupyter" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "AutoCAD", "icon": "autocad" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "House-Price-Prediction",
+      "url": "https://github.com/ab5002-debug/House-Price-Prediction",
+      "description": "Predicting house prices from property features with machine learning regression models.",
+      "language": "Jupyter Notebook",
+      "tags": ["machine-learning", "regression", "python"]
+    },
+    {
+      "name": "Employee-Churn-Prediction",
+      "url": "https://github.com/ab5002-debug/Employee-Churn-Prediction",
+      "description": "HR analytics: predicting employee churn with Gradient Boosting at 89.92% accuracy.",
+      "language": "Jupyter Notebook",
+      "tags": ["machine-learning", "hr-analytics", "python"]
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/ardabkii" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/ab5002-debug" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/arda-baki-527264363" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:ardabaki52@gmail.com" }
+  ],
+  "footer": "Always learning, always building.",
+  "excludeLanguages": [],
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
