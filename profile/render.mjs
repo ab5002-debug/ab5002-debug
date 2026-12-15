@@ -499,7 +499,7 @@ async function streakCard(p) {
   const css = `
 .glow{animation:glow ${T}s infinite both}
 @keyframes glow{0%{opacity:0;transform:scale(.2)}2%{opacity:1;transform:scale(1.35)}3.5%{transform:scale(1)}84%{opacity:1;transform:scale(1)}91%,100%{opacity:0;transform:scale(.2)}}`;
-  const label = `${fmtNum(total)} contributions in the last year. Current streak ${cur.len} days, longest streak ${longest.len} days.`;
+  const label = `${fmtNum(total)} contributions in the last year. Current streak ${cur.len} ${cur.len === 1 ? 'day' : 'days'}, longest streak ${longest.len} ${longest.len === 1 ? 'day' : 'days'}.`;
   return card({ w: FULL, h: H, p, T, css, body, sample: SAMPLE, label: label + (SAMPLE ? ' (sample data)' : '') });
 }
 

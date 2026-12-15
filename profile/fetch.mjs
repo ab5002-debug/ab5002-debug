@@ -70,7 +70,8 @@ do {
 } while (cursor);
 
 const languages = {};
-for (const repo of repos) {
+// skip this profile repo: its scripts aren't project code
+for (const repo of repos.filter((r) => r.name.toLowerCase() !== config.username.toLowerCase())) {
   for (const { size, node } of repo.languages.edges) {
     languages[node.name] ??= { size: 0, color: node.color };
     languages[node.name].size += size;
