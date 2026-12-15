@@ -12,12 +12,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: 88 commits, 0 PRs, 0 issues, 0 stars, 6 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: Jupyter Notebook 89%, SQL 4%, JavaScript 4%, C# 3%" src="profile/cards/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img alt="GitHub stats: 89 commits, 0 PRs, 0 issues, 0 stars, 6 repos" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img alt="Languages: Jupyter Notebook 93%, SQL 4%, C# 3%" src="profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="94 contributions in the last year. Current streak 1 days, longest streak 4 days." src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img alt="95 contributions in the last year. Current streak 1 day, longest streak 4 days." src="profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
